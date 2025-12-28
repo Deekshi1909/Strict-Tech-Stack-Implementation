@@ -1,0 +1,13 @@
+{
+  "name": "internship-task-2",
+  "version": "1.0ison.0",
+ "scripts": {
+  "build": "nunjucks index.njk -o dist -p src/templates",
+  "dev": "npm run build && npx serve dist"
+},
+  "devDependencies": {
+    "nunjucks": "^3.2.4",
+    "nunjucks-cli": "^1.0.0",
+    "vite": "^5.0.0"
+  }
+}
