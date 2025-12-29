@@ -1,0 +1,158 @@
+{% extends "layout.njk" %}
+
+{% block content %}
+
+  <!--contact info-->
+  <main class="container-fluid min-vh-100 bg-dark bg-opacity-75 text-light pt-5">
+
+    <div class="row justify-content-center g-4 mt-5">
+
+      <!-- Contact Form Column -->
+      <div class="col-lg-6">
+
+        <div class="card bg-dark bg-opacity-75 text-light shadow-lg h-100">
+
+          <!-- Logo -->
+          <div class="d-flex justify-content-center mt-n4">
+            <div class="bg-dark bg-opacity-75 text-primary rounded-circle 
+                      d-flex align-items-center justify-content-center" style="width:90px; height:90px;">
+              <i class="fa-solid fa-shield-halved fs-2"></i>
+            </div>
+          </div>
+
+          <div class="card-body p-4 text-center">
+            <h4 class="card-title text-primary mb-2">Contact CYBRAXIS</h4>
+            <p class="text-secondary mb-4">
+              Secure communication starts here.
+            </p>
+
+            <form>
+
+              <!-- Name -->
+              <div class="mb-3 text-start">
+                <label class="form-label">Full Name</label>
+                <input type="text"
+                  class="form-control bg-dark bg-opacity-75 text-light border border-secondary placeholder-white"
+                  placeholder="Enter your name">
+              </div>
+
+              <!-- Email -->
+              <div class="mb-3 text-start">
+                <label class="form-label">Email Address</label>
+                <input type="email"
+                  class="form-control bg-dark bg-opacity-75 text-light border border-secondary placeholder-white"
+                  placeholder="name@example.com">
+              </div>
+
+              <!-- Message -->
+              <div class="mb-3 text-start">
+                <label class="form-label">Message</label>
+                <textarea
+                  class="form-control bg-dark bg-opacity-75 text-light border border-secondary placeholder-white"
+                  rows="4" placeholder="Describe your query..."></textarea>
+              </div>
+              <br>
+
+              <!-- Submit -->
+              <div class="d-grid">
+                <button type="submit" class="btn btn-outline-primary">
+                  <i class="fa-solid fa-paper-plane me-2"></i>Send Secure Message
+                </button>
+              </div>
+
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Sidebar Column -->
+      <div class="col-lg-4 d-flex">
+        <div class="card bg-dark bg-opacity-75 text-light shadow-lg p-3 flex-fill">
+
+          <!-- Section 1: Cybersecurity Tips -->
+          <h5 class="text-primary mb-3">Cybersecurity Tips</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="fa-solid fa-shield-check me-2 text-primary"></i>Use strong, unique passwords.
+            </li>
+            <li class="mb-2"><i class="fa-solid fa-lock me-2 text-primary"></i>Enable two-factor authentication.</li>
+            <li class="mb-2"><i class="fa-solid fa-cloud-arrow-up me-2 text-primary"></i>Backup your data regularly.
+            </li>
+            <li class="mb-2"><i class="fa-solid fa-bug me-2 text-primary"></i>Keep software and antivirus updated.</li>
+            <li class="mb-2"><i class="fa-solid fa-user-secret me-2 text-primary"></i>Be cautious with emails and links.
+            </li>
+          </ul>
+
+          <hr class="border-secondary">
+
+          <!-- Section 2: Common Threats -->
+          <h5 class="text-primary mb-3">Common Threats</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="fa-solid fa-virus me-2 text-primary"></i>Phishing attacks</li>
+            <li class="mb-2"><i class="fa-solid fa-skull-crossbones me-2 text-primary"></i>Malware & Ransomware</li>
+            <li class="mb-2"><i class="fa-solid fa-network-wired me-2 text-primary"></i>Network intrusions</li>
+            <li class="mb-2"><i class="fa-solid fa-user-ninja me-2 text-primary"></i>Social engineering</li>
+          </ul>
+
+
+
+          <hr class="border-secondary">
+
+          <!-- Section 3: Useful Resources -->
+          <h5 class="text-primary mb-3">Resources & Tools</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="fa-solid fa-book me-2 text-primary"></i>Cybersecurity blogs</li>
+            <li class="mb-2"><i class="fa-solid fa-laptop-code me-2 text-primary"></i>Security tools & scanners</li>
+            <li class="mb-2"><i class="fa-solid fa-video me-2 text-primary"></i>Video tutorials</li>
+            <li class="mb-2"><i class="fa-solid fa-globe me-2 text-primary"></i>Official security advisories</li>
+          </ul>
+
+        </div>
+      </div>
+
+    </div>
+
+    </div>
+    <br>
+    <br>
+
+    <!-- Info Cards Section -->
+    <!-- Info Cards Section -->
+    <section class="bg-dark bg-opacity-75 py-5">
+      <div class="container">
+        <div class="row justify-content-center g-4">
+
+          <div class="col-md-4">
+            <div class="card bg-dark text-light border border-primary h-100 text-center p-3 shadow">
+              <i class="fa-solid fa-lock fa-2x mb-3 text-primary"></i>
+              <h5 class="card-title text-primary">Secure</h5>
+              <p class="card-text">All your messages are encrypted for maximum privacy.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card bg-dark text-light border border-primary h-100 text-center p-3 shadow">
+              <i class="fa-solid fa-headset fa-2x mb-3 text-primary"></i>
+              <h5 class="card-title text-primary">Support</h5>
+              <p class="card-text">Our team is available 24/7 to assist you with any query.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card bg-dark text-light border border-primary h-100 text-center p-3 shadow">
+              <i class="fa-solid fa-rocket fa-2x mb-3 text-primary"></i>
+              <h5 class="card-title text-primary">Fast</h5>
+              <p class="card-text">Quick responses and efficient solutions guaranteed.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <br>
+    <br>
+
+
+  </main>
+{% endblock %}

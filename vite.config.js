@@ -1,15 +1,20 @@
-import { defineConfig } from 'vite';
-import nunjucks from 'nunjucks';
+import { defineConfig } from "vite";
+import nunjucks from "nunjucks";
+import fs from "fs";
+import path from "path";
 
 export default defineConfig({
-  root: '.',
   server: {
-    open: true
+    port: 3000
   },
-  build: {
-    outDir: 'dist',
-    rollupOptions: {
-      input: 'index.html'
+  plugins: [
+    {
+      name: "nunjucks",
+      transformIndexHtml() {
+        const env = nunjucks.configure("src/templates", { autoescape: true });
+
+        return env.render("index.njk");
+      }
     }
-  }
+  ]
 });

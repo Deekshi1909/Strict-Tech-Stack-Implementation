@@ -1,80 +1,280 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Internship Task 2</title>
+  <meta charset="utf-8">
+  <title>CYBRAXIS</title>
+
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- Bootstrap CSS -->
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-  >
-
-  <style>
-    body {
-      background-color: #f8f9fa;
-      font-family: "Segoe UI", sans-serif;
-    }
-    h1, h2, h3 {
-      color: #0d6efd;
-    }
-    a {
-      text-decoration: none;
-    }
-  </style>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
 </head>
 
-<body>
-  <div class="container py-5">
+<body class="m-0 p-0">
 
-<h1 class="mb-4">📄 Internship Task 2 – Strict Tech Stack Implementation</h1>
 
-<h3>🎯 Objective</h3>
-<p>
-Recreate the deliverables from Task 1 using a mandatory templating engine
-and bundler/task runner combination.
-</p>
+<nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark w-100 m-0">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="./assets/images/logo.png" width="30" height="30" class="me-3">
+            </a>
+            <a class="navbar-brand" href="#">CYBRAXIS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+                aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span> </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <ul class="navbar-nav me-auto mb-2 mb-md-0">
+                    <li class="nav-item"> <a class="nav-link active" aria-current="page" href="index.html">Home</a> </li>
+                    <li class="nav-item"> <a class="nav-link" href="about.html">About</a> </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Courses
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Analyst</a></li>
+                            <li><a class="dropdown-item" href="#">Penetration Tester</a></li>
+                            <li><a class="dropdown-item" href="#">Red Team</a></li>
+                            <li><a class="dropdown-item" href="#">Blue Team</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Support</a></li>
+                            <li><a class="dropdown-item" href="#">Feedback</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"> <a class="nav-link" href="contact.html">Contact Info</a> </li>
+                </ul>
+                <div class="d-flex flex-column flex-lg-row align-items-center gap-2">
 
-<h3>🛠️ Mandatory Technology Stack</h3>
-<ul>
-  <li><strong>Templating Engine:</strong> Nunjucks</li>
-  <li><strong>Bundler / Task Runner:</strong> Vite</li>
-</ul>
+                    <form class="d-flex w-100 w-lg-auto" role="search">
+                        <input class="form-control me-lg-2" type="search" placeholder="Search" aria-label="Search">
+                        <button class="btn btn-outline-success" type="submit">
+                            Search
+                        </button>
+                    </form>
 
-<h3>📌 Requirements</h3>
-<ul>
-  <li>Exact formatting, emojis, and styling as Task 1</li>
-  <li>Templates written in Nunjucks</li>
-  <li>Build managed via bundler/task runner</li>
-  <li>Proper folder structure</li>
-</ul>
+                    <div class="d-flex justify-content-center gap-2 w-100 w-lg-auto">
+                        <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#loginModal">
+                            Login
+                        </button>
 
-<h3>📂 Folder Structure</h3>
-<pre>
-src/
- ├── templates/
- │    ├── layout.njk
- │    └── index.njk
- └── assets/
-dist/
-</pre>
+                        <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#signupModal">
+                            SignUp
+                        </button>
+                    </div>
 
-<h3>🔗 Task 1 GitHub Repository</h3>
-<p>
-  <a href="https://github.com/Deekshi1909/BootStrap" target="_blank">
-    https://github.com/Deekshi1909/BootStrap
-  </a>
-</p>
+                </div>
 
-<h3>✅ Expected Deliverables</h3>
-<ul>
-  <li>Compiled HTML output</li>
-  <li>Source templates</li>
-  <li>README with setup instructions</li>
-  <li>Separate Git repository & live link</li>
-</ul>
+            </div>
+        </div>
+    </nav>
+
+
+<div class="container mt-5 pt-5">
+  
+
+<div id="carouselExampleRide" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <div class="ratio ratio-21x9">
+        <img src="/assets/images/img1.jpg" class="w-100">
+      </div>
+      <div class="carousel-caption">
+        <h1>Protect Your Data</h1>
+        <p>Learn how to safeguard sensitive information.</p>
+        <button class="btn btn-success">Start Learning</button>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="ratio ratio-21x9">
+        <img src="/assets/images/img2.jpg" class="w-100">
+      </div>
+      <div class="carousel-caption">
+        <h1>Secure Networks</h1>
+        <p>Understand firewalls and encryption.</p>
+        <button class="btn btn-success">Start Learning</button>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="ratio ratio-21x9">
+        <img src="/assets/images/img3.jpg" class="w-100">
+      </div>
+      <div class="carousel-caption">
+        <h1>Stay Cyber Aware</h1>
+        <p>Recognize phishing and scams.</p>
+        <button class="btn btn-success">Start Learning</button>
+      </div>
+    </div>
 
   </div>
+</div>
+
+<div class="container my-4">
+        <div class="row justify-content-center">
+
+            <div class="col-md-6">
+                <div
+                    class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                    <div class="col p-4 d-flex flex-column position-static">
+                        <strong class="d-inline-block mb-2 text-danger-emphasis">Awareness</strong>
+                        <h3 class="mb-0">Top Online Scams in India</h3>
+                        <div class="mb-1 text-body-secondary">Updated 2025</div>
+                        <p class="card-text mb-auto">
+                            Learn how phishing emails, fake OTP calls, and QR scams are targeting users daily.
+                        </p>
+
+                    </div>
+                    <div class="col-auto d-none d-lg-block">
+                        <img class="bd-placeholder-img" src="/assets/images/a1.jpg" width="200" height="200">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div
+                    class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                    <div class="col p-4 d-flex flex-column position-static">
+                        <strong class="d-inline-block mb-2 text-success-emphasis">Career</strong>
+                        <h3 class="mb-0">Cybersecurity Roadmap</h3>
+                        <div class="mb-1 text-body-secondary">For Beginners</div>
+                        <p class="card-text mb-auto">
+                            A complete guide to start a career in cybersecurity from zero knowledge.
+                        </p>
+
+                    </div>
+                    <div class="col-auto d-none d-lg-block">
+                        <img class="bd-placeholder-img" src="/assets/images/a2.jpg" width="200" height="200">
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div
+                    class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                    <div class="col p-4 d-flex flex-column position-static">
+                        <strong class="d-inline-block mb-2 text-primary-emphasis">Learning</strong>
+                        <h3 class="mb-0">Red Team vs Blue Team</h3>
+                        <div class="mb-1 text-body-secondary">Roles Explained</div>
+                        <p class="card-text mb-auto">
+                            Understand offensive vs defensive security roles and required skill sets.
+                        </p>
+
+                    </div>
+                    <div class="col-auto d-none d-lg-block">
+                        <img class="bd-placeholder-img" src="/assets/images/a3.jpg" width="200" height="200">
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div
+                    class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                    <div class="col p-4 d-flex flex-column position-static">
+                        <strong class="d-inline-block mb-2 text-warning-emphasis">Tips</strong>
+                        <h3 class="mb-0">Password Security Mistakes</h3>
+                        <div class="mb-1 text-body-secondary">Must Read</div>
+                        <p class="card-text mb-auto">
+                            Avoid common password mistakes that hackers exploit to breach accounts.
+                        </p>
+
+                    </div>
+                    <div class="col-auto d-none d-lg-block">
+                        <img class="bd-placeholder-img" src="/assets/images/a4.jpg" width="200" height="200">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+</div>
+
+ <footer class="py-5 bg-dark text-white">
+        <div class="container">
+
+            <div class="row text-center text-md-start">
+
+                <div class="col-12 col-md-3 mb-4">
+                    <h5>Resources</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white-50">Home</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white-50">Threat Reports</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white-50">Tools</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white-50">FAQs</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white-50">About</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-3 mb-4">
+                    <h5>Solutions</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white-50">Network Security</a>
+                        </li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white-50">Cloud Security</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white-50">Endpoint Protection</a>
+                        </li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white-50">Incident Response</a>
+                        </li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white-50">Compliance</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-3 mb-4">
+                    <h5>Company</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white-50">About Us</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white-50">Careers</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white-50">Blog</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white-50">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-3 mb-4 text-center text-md-start">
+                    <form class="d-flex flex-column align-items-center align-items-md-start gap-2">
+
+                        <h5>Subscribe</h5>
+                        <p class="small text-white-50">
+                            Get monthly cybersecurity updates.
+                        </p>
+
+                        <div class="d-flex flex-column flex-sm-row gap-2
+                                justify-content-center justify-content-md-start
+                                w-100 w-sm-75 w-md-100">
+
+                            <input type="email" class="form-control" placeholder="Email address">
+                            <button class="btn btn-primary">Subscribe</button>
+
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+    <div
+        class="d-flex flex-column flex-sm-row justify-content-center align-items-center py-3 border-top border-secondary">
+
+        <p class="m-0 text-center w-100 lh-sm">
+            © 2025 CyberSecure Inc. All rights reserved.
+        </p>
+
+        <div class="d-flex gap-3 mt-2 mt-sm-0">
+            <i class="fa-brands fa-square-linkedin fs-4"></i>
+            <i class="fa-brands fa-instagram fs-4"></i>
+            <i class="fa-brands fa-facebook fs-4"></i>
+        </div>
+
+    </div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/js/main.js"></script>
+
 </body>
 </html>
